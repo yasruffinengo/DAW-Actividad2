@@ -1,0 +1,47 @@
+/* estilo general */
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px;
+  line-height: 1.6;
+}
+
+/* header */
+header {
+  margin-bottom: 20px;
+}
+.info a{
+    display: inline-block;
+    padding: 3px 10px;
+    background-color: orange;
+    color: white;
+  text-decoration: none;
+}
+
+header h1 {
+  font-size: 28px;
+}
+
+/* subtítulo */
+h2 {
+  font-size: 20px;
+  color: #555;
+}
+
+/* imagen */
+img {
+  width: 100%;
+  max-width: 600px;
+  margin: 20px 0;
+}
+
+/* párrafos */
+p {
+  font-size: 16px;
+}
+
+/* footer */
+footer {
+  margin-top: 30px;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+}
